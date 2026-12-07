@@ -174,6 +174,7 @@ public class MoglixAutomation {
 
         continueButton.click();
             // risht rahuwawanhshi
+        //1234567890
 
         // Automation steps will go here
 
