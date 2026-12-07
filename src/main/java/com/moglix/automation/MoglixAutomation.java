@@ -173,6 +173,7 @@ public class MoglixAutomation {
                         By.xpath("//button[normalize-space()='CONTINUE']")));
 
         continueButton.click();
+            // risht rahuwawanhshi
 
         // Automation steps will go here
 
